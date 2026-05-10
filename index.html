@@ -1,0 +1,139 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MYR Price Converter</title>
+
+  <style>
+
+    body{
+      font-family: Arial, sans-serif;
+      background:#f4f6f9;
+      padding:30px;
+    }
+
+    .container{
+      max-width:700px;
+      margin:auto;
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    label{
+      display:block;
+      margin-bottom:8px;
+      font-weight:bold;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      border-radius:10px;
+      border:1px solid #ccc;
+      font-size:16px;
+      margin-bottom:20px;
+      box-sizing:border-box;
+    }
+
+    .results{
+      margin-top:20px;
+      margin-bottom:40px;
+    }
+
+    .card{
+      background:#fafafa;
+      border:1px solid #e0e0e0;
+      border-radius:14px;
+      padding:20px;
+      margin-bottom:15px;
+    }
+
+    .country{
+      font-size:18px;
+      font-weight:bold;
+      margin-bottom:10px;
+      color:#333;
+    }
+
+    .price{
+      font-size:32px;
+      color:#0066cc;
+      font-weight:bold;
+    }
+
+    .settings-title{
+      margin-top:30px;
+      margin-bottom:20px;
+      font-size:22px;
+      font-weight:bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>MYR Overseas Price Converter</h1>
+
+    <label>Malaysia Price (MYR)</label>
+    <input type="number" id="myrPrice" value="100" step="0.01">
+
+    <div class="results">
+
+      <div class="card">
+        <div class="country">🇸🇬 Singapore</div>
+        <div class="price">
+          SGD <span id="sgdResult">0.00</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="country">🇵🇭 Philippines</div>
+        <div class="price">
+          PHP <span id="phpResult">0.00</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="country">🇹🇭 Thailand</div>
+        <div class="price">
+          THB <span id="thbResult">0.00</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="settings-title">
+      Settings
+    </div>
+
+    <label>SGD Exchange Rate</label>
+    <input type="number" id="sgdRate" value="0.3" step="0.0001">
+
+    <label>PHP Exchange Rate</label>
+    <input type="number" id="phpRate" value="13.3728" step="0.0001">
+
+    <label>THB Exchange Rate</label>
+    <input type="number" id="thbRate" value="7.7108" step="0.0001">
+
+    <label>Markup Multiplier (%)</label>
+    <input type="number" id="markup" value="130" step="1">
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+```
